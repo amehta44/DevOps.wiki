@@ -38,9 +38,19 @@ Other elements of extreme programming include: programming in pairs or doing ext
 
 ## Tools
 
+### Ansible
+An open-source automation engine that automates cloud provisioning, configuration management, and application deployment.
+
+### Vagrant
+Enables users to create and configure lightweight, reproducible, and portable development environments.
+
 ### Jenkins
+Cross-platform, continuous integration and continuous delivery application
 
 ### Chef and Puppet
+Whether you have five or five thousand servers, Chef lets you manage them all by turning infrastructure into code. Infrastructure described as code is flexible, versionable, human-readable, and testable. Whether your infrastructure is in the cloud, on-premises or in a hybrid environment, you can easily and quickly adapt to your business's changing needs with Chef.
+
+Puppet is considered a more operations and sysadmin-oriented solution when compared to Chef, though again—these role-based distinctions are becoming less relevant with each release.
 
 ### Docker
-
+An open-source project that automates the deployment of applications inside software containers.
